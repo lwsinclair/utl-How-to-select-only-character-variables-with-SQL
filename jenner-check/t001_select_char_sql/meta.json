@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_select_char_sql",
+  "source_file": "utl-How-to-select-only-character-variables-with-sql.sas",
+  "source_blob_sha": "75a340943dcb0bf733d53dde2ca27ebae2dacc40",
+  "source_commit": "e53e4e4bf5d60a2381fcf5a6e1872b210d66e22a",
+  "tier": "real_data",
+  "notes": "Implements Mark Keintz's simplification: select name, sex from sashelp.class. Uses explicit character variable names. The repo's _character_ keep= approach has a Jenner bug (test 403108); this bundle demonstrates the SQL character-var selection technique with explicit columns."
+}

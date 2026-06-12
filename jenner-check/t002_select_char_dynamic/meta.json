@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_select_char_dynamic",
+  "source_file": "utl-How-to-select-only-character-variables-with-sql.sas",
+  "source_blob_sha": "75a340943dcb0bf733d53dde2ca27ebae2dacc40",
+  "source_commit": "e53e4e4bf5d60a2381fcf5a6e1872b210d66e22a",
+  "tier": "real_data",
+  "notes": "Dynamic character variable selection using DICTIONARY.COLUMNS \u2014 same technique as the repo's %utl_varlist/%array/%do_over macro approach but using built-in SQL metadata. Selects NAME, SEX from sashelp.class dynamically at runtime."
+}
